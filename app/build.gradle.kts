@@ -147,8 +147,8 @@ dependencies {
 
     // 液态玻璃底栏：真正的背景模糊（backdrop blur）。Compose 原生做不到。
     // 2.x 把模糊能力拆到独立 artifact，haze 只保留 HazeState 等基础设施。
-    implementation("dev.chrisbanes.haze:haze:2.1.0")
-    implementation("dev.chrisbanes.haze:haze-blur:2.1.0")
+    implementation("dev.chrisbanes.haze:haze:2.2.0")
+    implementation("dev.chrisbanes.haze:haze-blur:2.2.0")
 
     // 原本给 debug 变体用的 Compose 预览工具（ui-tooling）随 debug 变体一起移除：
     // 打进 release 包会增体积，也会把调试入口带进线上包。
